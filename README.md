@@ -36,6 +36,12 @@ Python · Apache Spark · PySpark MLlib · Docker · Jupyter Notebook
 ```
 3. Open Jupyter in your browser using the URL shown in the terminal, then run the notebooks in `notebooks/`.
 
+## Authors
+
+Pablo Herrera, Michelle Mejía and Silvia Illescas.
+
+Pablo worked on the data preparation, PCA and K-means clustering. Michelle worked on the classification models and Silvia on the regression model.
+
 ---
 
 *Developed as part of the Data Science course at Universidad del Valle de Guatemala.*
