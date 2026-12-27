@@ -38,9 +38,9 @@ Python · Apache Spark · PySpark MLlib · Docker · Jupyter Notebook
 
 ## Authors
 
-Pablo Herrera, Michelle Mejía and Silvia Illescas.
+Pablo Herrera, Emilio Reyes, Michelle Mejía and Silvia Illescas.
 
-Pablo worked on the data preparation, PCA and K-means clustering. Michelle worked on the classification models and Silvia on the regression model.
+Pablo and Emilio worked together on the data preparation, PCA and K-means clustering. Michelle worked on the classification models and Silvia on the regression model.
 
 ---
 
